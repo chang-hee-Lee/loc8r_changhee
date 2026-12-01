@@ -1,0 +1,19 @@
+extends layout
+include _includes/sharedHTMLfunctions
+block content
+  .row.banner
+    .col-12
+      h1= pageHeader.title
+        small #{pageHeader.strapline}
+  .row
+    .col-12.col-md-8
+      .error= message
+
+      app-home-list
+
+    .col-12.col-md-4
+      p.lead= sidebar
+
+block scripts
+  script(src='/build/browser/polyfills-FFHMD2TL.js', type='module')
+  script(src='/build/browser/main-NAZNINBE.js', type='module')
